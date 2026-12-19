@@ -141,7 +141,7 @@ Regenerate the sample log: `python tests/generate_sample_log.py`
 Double-click `build_exe.bat` (or run it in a terminal). Output: `dist/MiniSIEM.exe` plus
 `dist/logs/`. MySQL Server must still be installed on the PC running the exe.
 
-## 8. Suggested team split (matches the proposal)
+## 8. Suggested team split 
 
 | Member | Files |
 |--------|-------|
@@ -153,7 +153,7 @@ Double-click `build_exe.bat` (or run it in a terminal). Output: `dist/MiniSIEM.e
 
 Out of scope (by design): live log collection, ML detection, automatic IP blocking.
 
-## 9. Real live source (Ubuntu / WSL)
+## 9. Real live source 
 
 For a *real* `auth.log`: in Ubuntu (WSL or VM) install `openssh-server rsyslog sshpass`, start `ssh` and `rsyslog`,
 and let the wrong-password logins happen there. Copy the file to Windows (or on WSL let it write to
@@ -163,7 +163,7 @@ and let the wrong-password logins happen there. Copy the file to Windows (or on 
 sudo tail -F /var/log/auth.log >> /mnt/c/Users/YOURNAME/Desktop/live_auth.log
 ```
 
-## 10. Limits (be honest in the demo)
+## 10. Limits 
 
 * Live watch is *near* real-time (polling every few seconds) and follows **one file** - there is no network agent.
 * The risk score is a transparent, rule-based calculation - it is **not** machine learning / AI.
